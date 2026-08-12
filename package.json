@@ -3,10 +3,12 @@
   "private": true,
   "sideEffects": false,
   "type": "module",
+  "packageManager": "pnpm@10.14.0",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
     "build:dev": "vite build --mode development",
+    "build:docker": "vite build --config vite.docker.config.ts",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write ."
